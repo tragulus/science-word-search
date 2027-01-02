@@ -1,5 +1,5 @@
 // Offline support: serve from the cache at once, refresh it in the background.
-const CACHE = 'science-words-v21';
+const CACHE = 'science-words-v22';
 const FILES = ['./', 'index.html', 'css/style.css', 'js/engine.js', 'js/strings.js', 'js/songs.js', 'js/sound.js', 'js/app.js', 'data/terms.en.js', 'data/terms.id.js',
   'manifest.webmanifest', 'assets/icon-192.png', 'assets/background.webp', 'assets/owl-search.webp', 'assets/owl-trophy.webp', 'assets/owl-idea.webp', 'assets/owl-happy.webp',
   ...['medicine', 'biology', 'chemistry', 'physics', 'astronomy', 'psychology'].map(n => `assets/${n}.webp`)];
