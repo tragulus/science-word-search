@@ -29,7 +29,7 @@ A word search game for the phone browser, built on real science vocabulary. No a
 
 On a phone, choose "Add to Home Screen" in the browser menu to install it like an app.
 
-**Android app:** [download the APK](https://github.com/tragulus/science-word-search/releases/latest/download/science-word-search.apk). It keeps itself up to date;.
+**Android app:** [download the APK](https://github.com/tragulus/science-word-search/releases/latest/download/science-word-search.apk). It keeps itself up to date.
 
 
 Sources and licences: [CREDITS.md](CREDITS.md)
