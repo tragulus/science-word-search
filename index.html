@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Science Word Search</title>
+<meta name="claude:search" content="A mobile word search game with science vocabulary. Players pick a medicine, biology, chemistry, physics, astronomy or psychology edition, drag across a letter grid to find hidden terms, and learn each definition. Has a daily puzzle, hints, clue mode, a notebook of collected terms, and English and Indonesian versions. Illustrated night laboratory with an owl scientist.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Find hidden science terms and learn what they mean. Medicine, biology, chemistry, physics, astronomy and psychology editions.">
+<meta name="theme-color" content="#062a52">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="splash" aria-hidden="true"></div>
+<main id="app"></main>
+<div id="toast" role="status" aria-live="polite"></div>
+<dialog id="sheet"></dialog>
+<script src="data/terms.en.js"></script>
+<script src="data/terms.id.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/strings.js"></script>
+<script src="js/songs.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

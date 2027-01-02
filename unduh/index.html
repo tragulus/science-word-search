@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Pasang Cari Kata Sains di HP</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="Game cari kata berisi lebih dari 1.800 istilah sains. Gratis, tanpa iklan, tanpa akun. Pasang di iPhone, iPad, atau Android.">
+<meta name="theme-color" content="#ffc93c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cari Kata Sains: pasang gratis di HP">
+<meta property="og:description" content="Mata kamu sejeli apa? Temukan istilah sains, pahami artinya. Untuk iPhone, iPad, dan Android.">
+<meta property="og:url" content="https://tragulus.github.io/science-word-search/unduh/">
+<meta property="og:image" content="https://tragulus.github.io/science-word-search/unduh/img/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<!-- The game's own manifest: installing from this page installs the game, which opens at its start screen. -->
+<link rel="manifest" href="../manifest.webmanifest">
+<meta name="apple-mobile-web-app-title" content="Science Words">
+<link rel="icon" href="../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/icon-180.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@600;700;800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<p class="inapp" id="inapp" hidden>Halaman ini terbuka di dalam aplikasi lain. Untuk memasang game, buka menu di pojok layar, lalu pilih <b>Buka di browser</b>.</p>
+<header class="hero">
+  <div class="wrap">
+    <div class="intro">
+      <h1>Cari Kata Sains</h1>
+      <p class="lead">Temukan istilahnya, pahami artinya. Lebih dari 1.800 istilah dari enam bidang sains, langsung di HP.</p>
+      <div class="acts" id="acts">
+        <a class="btn" href="#iphone" data-os="ios">Pasang di iPhone</a>
+        <a class="btn" href="#android" data-os="android">Pasang di Android</a>
+      </div>
+      <p class="play"><a href="../">Main di browser tanpa memasang</a></p>
+      <p class="facts">Gratis, tanpa iklan, tanpa akun</p>
+    </div>
+    <div class="stage">
+      <img class="phone back" src="img/home.webp" width="640" height="1385" alt="Layar utama game dengan enam bidang: kedokteran, biologi, kimia, fisika, astronomi, dan psikologi">
+      <img class="phone front" src="img/play.webp" width="640" height="1385" alt="Papan huruf topik Tata surya dengan tiga istilah yang sudah ditemukan">
+      <img class="owl" src="../assets/owl-search.webp" width="367" height="436" alt="">
+    </div>
+  </div>
+</header>
+
+<main>
+
+<section class="install" aria-label="Cara memasang">
+  <div class="wrap two">
+    <article id="iphone">
+      <h2>iPhone dan iPad</h2>
+      <p>Dipasang dari Safari, tanpa App Store.</p>
+      <ol>
+        <li>Buka halaman ini di <b>Safari</b>.</li>
+        <li>Ketuk <b>Bagikan</b> <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3M8 7l4-4 4 4M7 10H5v11h14V10h-2"/></svg>. Kalau tombolnya tidak terlihat, ketuk <b>•••</b> di sebelah alamat dulu.</li>
+        <li>Gulir ke bawah, pilih <b>Tambah ke Layar Utama</b>.</li>
+        <li>Biarkan pilihan <b>Buka sebagai app web</b> menyala, lalu ketuk <b>Tambah</b>.</li>
+      </ol>
+      <p class="done"><img src="../assets/icon-192.png" width="52" height="52" alt=""><span>Ikon <b>Science Words</b> muncul di layar utama. Buka dari sana.</span></p>
+      <div class="scan" id="scan">
+        <img src="img/qr.svg" width="148" height="148" alt="Kode QR menuju halaman ini">
+        <p><b>Sedang di komputer?</b> Pindai kode ini dengan kamera HP untuk membuka halaman ini di sana.</p>
+      </div>
+    </article>
+    <article id="android">
+      <h2>Android</h2>
+      <p>Ada dua cara. Pilih salah satu.</p>
+      <h3>Lewat Chrome, paling cepat</h3>
+      <button class="btn small" id="pwa" hidden>Pasang sekarang</button>
+      <ol>
+        <li>Buka halaman ini di <b>Chrome</b>, lalu ketuk menu <b>⋮</b>.</li>
+        <li>Pilih <b>Instal aplikasi</b> atau <b>Tambahkan ke layar utama</b>, lalu <b>Instal</b>.</li>
+      </ol>
+      <h3>Unduh aplikasinya (APK)</h3>
+      <a class="btn small" href="https://github.com/tragulus/science-word-search/releases/latest/download/science-word-search.apk">Unduh APK, 0,8 MB</a>
+      <ol>
+        <li>Buka berkas yang sudah diunduh.</li>
+        <li>Kalau diminta, izinkan browser memasang aplikasi, lalu kembali dan ketuk <b>Instal</b>.</li>
+      </ol>
+      <p class="note">Untuk Android 8.0 ke atas. Android memberi peringatan karena aplikasi ini tidak berasal dari Play Store.</p>
+    </article>
+  </div>
+</section>
+
+<section class="feat">
+  <div class="wrap"><h2>Isi gamenya</h2></div>
+  <ul class="shots" tabindex="0" aria-label="Screenshot fitur game">
+    <li><img loading="lazy" src="img/play.webp" width="640" height="1385" alt="Papan huruf dengan istilah yang ditandai warna"><h3>Cari istilah</h3><p>Geser jari mendatar, menurun, atau diagonal. Level awal ringan, lalu makin menantang.</p></li>
+    <li><img loading="lazy" src="img/clues.webp" width="640" height="1385" alt="Mode Petunjuk menampilkan arti istilah"><h3>Mode Petunjuk</h3><p>Yang terlihat hanya artinya. Tebak dulu istilahnya, baru cari di papan.</p></li>
+    <li><img loading="lazy" src="img/rush.webp" width="640" height="1385" alt="Papan mode Rush dengan sisa waktu"><h3>Rush</h3><p>Mulai dari 60 detik. Setiap kata menambah waktu, dan papannya makin sulit.</p></li>
+    <li><img loading="lazy" src="img/quiz.webp" width="640" height="1385" alt="Soal kuis dengan empat pilihan arti"><h3>Kuis</h3><p>Sepuluh soal arti istilah. Yang salah dijawab akan muncul lagi.</p></li>
+    <li><img loading="lazy" src="img/win.webp" width="640" height="1385" alt="Layar level selesai dengan bintang, poin, dan arti istilah"><h3>Bintang dan combo</h3><p>Temukan kata beruntun untuk poin sampai x5, lalu baca arti setiap istilah.</p></li>
+    <li><img loading="lazy" src="img/ranks.webp" width="640" height="1385" alt="Daftar sembilan pangkat dan skor terbaik"><h3>Sembilan pangkat</h3><p>Naik dari Anak Magang sampai Peraih Nobel, dengan lencana di tiap pangkat.</p></li>
+    <li><img loading="lazy" src="img/notebook.webp" width="640" height="1385" alt="Catatan berisi istilah yang sudah ditemukan beserta artinya"><h3>Catatan istilah</h3><p>Semua istilah yang sudah ditemukan tersimpan bersama artinya.</p></li>
+  </ul>
+  <div class="wrap"><p class="more">Ada juga teka-teki harian, edisi bahasa Inggris, serta tata letak khusus tablet. Setelah dibuka sekali, game bisa dimainkan tanpa internet.</p></div>
+</section>
+
+<section class="ask">
+  <div class="wrap">
+    <h2>Sebelum memasang</h2>
+    <dl>
+      <div><dt>Pilih Chrome atau APK?</dt><dd>Gamenya sama. Pemasangan lewat Chrome lebih singkat. APK memakai getaran bawaan HP yang lebih terasa.</dd></div>
+      <div><dt>Bagaimana pembaruannya?</dt><dd>Game memperbarui diri saat dibuka dengan internet. Aplikasi APK juga memberi tahu kalau ada versi baru.</dd></div>
+      <div><dt>Apakah progres ikut pindah?</dt><dd>Progres disimpan di perangkat, dan bisa terpisah antara browser dan aplikasi. Sebaiknya pasang dulu, baru mulai bermain.</dd></div>
+      <div><dt>Apakah iPhone bisa bergetar?</dt><dd>Belum. Getaran hanya ada di Android. Suara dan musik tersedia di keduanya.</dd></div>
+    </dl>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="../assets/owl-happy.webp" width="480" height="466" alt="">
+    <p class="end">Mata kamu sejeli apa?</p>
+    <a class="btn" href="../">Main sekarang</a>
+    <p>Game ini untuk belajar kosakata, bukan nasihat medis.</p>
+  </div>
+</footer>
+<script src="page.js"></script>
+</body>
+</html>
